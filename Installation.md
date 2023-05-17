@@ -1,0 +1,7 @@
+# How to install CatAiOs
+
+1. run `wget https://raw.githubusercontent.com/TheAio/CatAiOs/main/installer/install.lua`
+2. run `install`
+3. agree to the license(es)
+4. fill out the details to create your first account
+5. done!
